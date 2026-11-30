@@ -91,9 +91,10 @@ Jatri is a modern car rental platform that enables users to seamlessly discover,
 
 I'm open to internships, junior roles, and collaborations. If you'd like to talk about web development, or you have an opportunity in mind, reach out:
 
+- 🌐 [Portfolio](https://nushrathmomita.netlify.app/)
+- 🧠 [Codolio](https://codolio.com/profile/nushrath)
 - 💼 [LinkedIn](https://linkedin.com/in/nushrathmomita)
 - 📧 [Email Me](mailto:nushrathhussain961@gmail.com)
-- 🌐 [Portfolio](https://nushrathmomita.netlify.app/)
 
 <p align="center">
   <i>Thanks for stopping by! ⭐</i>

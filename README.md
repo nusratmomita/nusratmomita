@@ -58,10 +58,10 @@ Jatri is a modern car rental platform that enables users to seamlessly discover,
 
 **Languages**
 
-**Frontend**
-
 ![C](https://skillicons.dev/icons?i=c) ![C++](https://skillicons.dev/icons?i=cpp) ![JavaScript](https://skillicons.dev/icons?i=js)
  ![Java](https://skillicons.dev/icons?i=java) ![Python](https://skillicons.dev/icons?i=py)
+
+**Frontend**
 
 ![HTML5](https://skillicons.dev/icons?i=html) ![CSS3](https://skillicons.dev/icons?i=css) ![Tailwind](https://skillicons.dev/icons?i=tailwind) ![Bootstrap](https://skillicons.dev/icons?i=bootstrap) ![React](https://skillicons.dev/icons?i=react) ![Redux](https://skillicons.dev/icons?i=redux)
 
